@@ -13,9 +13,9 @@
 
 </div>
 
-![Example](image1.png)
-
 **English** | [Русский](README.ru.md)
+
+![Example](image1.png)
 
 # rpc4SoundCloud Enhanced
 
