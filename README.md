@@ -17,7 +17,7 @@
 
 ![Example](image1.png)
 
-# rpc4SoundCloud Enhanced
+## Description
 
 Discord Rich Presence for SoundCloud. The project reads the current track from a browser tab on soundcloud.com and publishes it as a "Listening to SoundCloud" activity in the Discord desktop client through a Vencord plugin.
 
