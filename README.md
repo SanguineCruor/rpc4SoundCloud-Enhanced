@@ -1,6 +1,8 @@
 <div align="center">
 
-# ![Teto](Peto.png) rpc4SoundCloud Enhanced
+<img src="Peto.png" width="200" alt="Teto" />
+
+# rpc4SoundCloud Enhanced
 
 **Discord Rich Presence for SoundCloud with a fixed timer, progress bar, and buffering handling.**
 
