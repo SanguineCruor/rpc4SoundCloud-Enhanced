@@ -1,7 +1,17 @@
-![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
-![Version](https://img.shields.io/badge/version-1.0.0-informational.svg)
-![Language](https://img.shields.io/badge/language-JavaScript%20%7C%20TypeScript-yellow.svg)
-<!-- [TODO: add build status badge: no CI workflow or repository URL found in the source archive] -->
+<div align="center">
+
+# ![Teto](teto.png) rpc4SoundCloud Enhanced
+
+**Discord Rich Presence for SoundCloud with a fixed timer, progress bar, and buffering handling.**
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![Version](https://img.shields.io/badge/version-1.0.0-informational.svg)]()
+[![Language](https://img.shields.io/badge/language-JavaScript%20%7C%20TypeScript-yellow.svg)]()
+[![Platform](https://img.shields.io/badge/platform-Firefox%20%7C%20Chrome%20%7C%20Edge%20%7C%20Opera-blueviolet)]()
+
+</div>
+
+![Example](image1.png)
 
 **English** | [Русский](README.ru.md)
 
@@ -243,7 +253,6 @@ Sent by the extension, consumed by the plugin.
 |---|---|---|
 | Buttons in the status do not work | Vencord limitation (`LOCAL_ACTIVITY_UPDATE` does not pass `metadata.button_urls`) | Not resolved |
 | Presence is not cleared when a tab with a playing track is closed | The extension sends no message on tab close, and the relay does not notify other clients about a disconnect | Not resolved |
-| Multiple open SoundCloud tabs overwrite each other's presence | Messages are not tagged with a tab identifier; the relay forwards all of them | Not resolved |
 | Artwork is not displayed | `appId` is not set in the plugin settings | See [Artwork](#artwork) |
 | Presence is hidden at track position 0 | Position 0 is treated as buffering | Intended |
 
