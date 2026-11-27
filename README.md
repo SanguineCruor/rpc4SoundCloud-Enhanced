@@ -5,6 +5,7 @@
 # rpc4SoundCloud Enhanced
 
 **Discord Rich Presence for SoundCloud with a fixed timer, progress bar, and buffering handling.**
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Version](https://img.shields.io/badge/version-1.0.0-informational.svg)]()
 [![Language](https://img.shields.io/badge/language-JavaScript%20%7C%20TypeScript-yellow.svg)]()
