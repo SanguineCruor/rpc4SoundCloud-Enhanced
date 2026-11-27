@@ -1,6 +1,6 @@
 <div align="center">
 
-# ![Teto](teto.png) rpc4SoundCloud Enhanced
+# ![Teto](Peto.png) rpc4SoundCloud Enhanced
 
 **Discord Rich Presence for SoundCloud with a fixed timer, progress bar, and buffering handling.**
 
@@ -14,8 +14,6 @@
 ![Example](image1.png)
 
 **English** | [Русский](README.ru.md)
-
-![Example](image1.png)
 
 # rpc4SoundCloud Enhanced
 
