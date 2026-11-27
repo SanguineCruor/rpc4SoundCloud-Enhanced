@@ -1,13 +1,23 @@
-![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
-![Version](https://img.shields.io/badge/version-1.0.0-informational.svg)
-![Language](https://img.shields.io/badge/language-JavaScript%20%7C%20TypeScript-yellow.svg)
-<!-- [TODO: добавить бейдж статуса сборки: в архиве исходников не найдены ни CI-workflow, ни URL репозитория] -->
+<div align="center">
+
+<img src="Peto.png" width="200" alt="Teto" />
+
+# rpc4SoundCloud Enhanced
+
+**Discord Rich Presence для SoundCloud с исправленным таймером, полосой прогресса и обработкой буферизации.**
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![Version](https://img.shields.io/badge/version-1.0.0-informational.svg)]()
+[![Language](https://img.shields.io/badge/language-JavaScript%20%7C%20TypeScript-yellow.svg)]()
+[![Platform](https://img.shields.io/badge/platform-Firefox%20%7C%20Chrome%20%7C%20Edge%20%7C%20Opera-blueviolet)]()
 
 [English](README.md) | **Русский**
 
 ![Пример](image1.png)
 
-# rpc4SoundCloud Enhanced
+</div>
+
+## Описание
 
 Discord Rich Presence для SoundCloud. Проект считывает текущий трек из вкладки браузера на soundcloud.com и публикует его как активность "Listening to SoundCloud" в десктопном клиенте Discord через плагин Vencord.
 
@@ -243,7 +253,6 @@ Discord не принимает прямой URL изображения в `asse
 |---|---|---|
 | Кнопки в статусе не работают | Ограничение Vencord (механизм `LOCAL_ACTIVITY_UPDATE` не передает `metadata.button_urls`) | Не решено |
 | Presence не очищается при закрытии вкладки с воспроизводимым треком | Расширение не отправляет сообщение при закрытии вкладки, а relay не уведомляет остальных клиентов об отключении | Не решено |
-| Несколько открытых вкладок SoundCloud перезаписывают presence друг друга | Сообщения не помечаются идентификатором вкладки; relay пересылает все сообщения | Не решено |
 | Обложка не отображается | В настройках плагина не задан `appId` | См. [Обложка](#обложка) |
 | Presence скрыт на позиции трека 0 | Позиция 0 рассматривается как буферизация | Так задумано |
 
