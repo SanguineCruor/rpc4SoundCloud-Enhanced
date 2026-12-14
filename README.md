@@ -23,6 +23,13 @@ Discord Rich Presence for SoundCloud. The project reads the current track from a
 
 This is a fork of [rpc4SoundCloud](https://github.com/loren-wastaken/rpc4SoundCloud) by loren-wastaken. The playback state handling was rewritten; see [Improvements over the original](#improvements-over-the-original).
 
+> [!WARNING]
+> **IMPORTANT:** This repository and its plugin work **only on the Electron version of Discord** (via Vencord).
+>
+> Discord is actively migrating to a new native Rust client (Project Phoenix). Once Discord completely drops Electron, **this plugin will stop working**, as Vencord will no longer be able to inject into the client.
+>
+> In the future, the project **may** be ported to another mod loader for the Rust version of Discord (if one appears), but there are **no guarantees yet**. As long as Discord hasn't forced the update, the plugin works.
+
 ## Contents
 
 - [Improvements over the original](#improvements-over-the-original)
