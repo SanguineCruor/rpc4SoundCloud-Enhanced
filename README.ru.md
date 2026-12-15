@@ -12,6 +12,7 @@
 [![Platform](https://img.shields.io/badge/platform-Firefox%20%7C%20Chrome%20%7C%20Edge%20%7C%20Opera-blueviolet)]()
 [![Firefox Add-on](https://img.shields.io/amo/v/rpc4soundcloud-enhanced?label=Firefox%20Add-on&color=orange)](https://addons.mozilla.org/ru/firefox/addon/rpc4soundcloud-enhanced/)
 [![Users](https://img.shields.io/amo/users/rpc4soundcloud-enhanced?label=users&color=blue)](https://addons.mozilla.org/ru/firefox/addon/rpc4soundcloud-enhanced/)
+[![Downloads](https://img.shields.io/github/downloads/SanguineCruor/rpc4SoundCloud-Enhanced/total?label=downloads&color=brightgreen)](https://github.com/SanguineCruor/rpc4SoundCloud-Enhanced/releases)
 
 [English](README.md) | **Русский**
 
